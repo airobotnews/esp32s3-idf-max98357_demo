@@ -1,0 +1,50 @@
+menu "MAX98357A Audio Configuration"
+
+    config AUDIO_SAMPLE_RATE
+        int "Audio Sample Rate (Hz)"
+        default 44100
+        help
+            Sample rate for I2S audio output.
+            Common values: 44100 (CD quality), 48000 (digital audio)
+
+    config AUDIO_TEST_FREQUENCY
+        int "Test Tone Frequency (Hz)"
+        default 440
+        help
+            Frequency of the test tone in Hz.
+            440 Hz is the standard A4 note.
+
+    config AUDIO_AMPLITUDE_PERCENT
+        int "Test Tone Amplitude (0-100%)"
+        default 50
+        help
+            Amplitude of the test tone in percentage.
+            0 = silence, 100 = maximum volume.
+            Recommended: 30-50 to avoid distortion.
+
+    config I2S_BCLK_GPIO
+        int "I2S BCLK GPIO Pin"
+        default 4
+        help
+            GPIO pin number for I2S Bit Clock (BCLK).
+
+    config I2S_LRCLK_GPIO
+        int "I2S LRCLK GPIO Pin"
+        default 5
+        help
+            GPIO pin number for I2S Left/Right Clock (LRCLK/WS).
+
+    config I2S_DOUT_GPIO
+        int "I2S DOUT GPIO Pin"
+        default 6
+        help
+            GPIO pin number for I2S Data Out to MAX98357A DIN.
+
+    config I2S_SD_MODE_GPIO
+        int "MAX98357A SD_MODE GPIO Pin"
+        default 7
+        help
+            GPIO pin number for MAX98357A shutdown mode control.
+            High = normal operation, Low = shutdown.
+
+endmenu

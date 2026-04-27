@@ -1,0 +1,25 @@
+# ESP-IDF build artifacts
+build/
+# sdkconfig
+# sdkconfig.old
+# sdkconfig.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.log
